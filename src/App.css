@@ -1,0 +1,104 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #333;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.card-header {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-size: 0.875rem;
+  color: #aaa;
+}
+
+input, select {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  padding: 0.75rem;
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.btn-primary {
+  background: #646cff;
+  color: white;
+  width: 100%;
+}
+.btn-primary:hover {
+  background: #535bf2;
+}
+
+.btn-danger {
+  background: #ff4444;
+  color: white;
+}
+.btn-danger:hover {
+  background: #dd3333;
+}
+
+.log-panel {
+  background: #000;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem;
+  height: 300px;
+  overflow-y: auto;
+  font-family: monospace;
+  font-size: 0.875rem;
+}
+
+.log-entry {
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #222;
+}
+.log-info { color: #88ccff; }
+.log-success { color: #88ff88; }
+.log-error { color: #ff8888; }
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.status-active { background: #1b5e20; color: #a5d6a7; }
+.status-idle { background: #424242; color: #bdbdbd; }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
